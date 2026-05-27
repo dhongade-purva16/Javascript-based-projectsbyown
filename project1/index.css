@@ -1,0 +1,57 @@
+body {
+  background-color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.card {
+  background-color: antiquewhite;
+  width: 300px;
+  text-align: center;
+  padding: 20px;
+  min-height: 300px;
+  /* to avoid overflow of text dont fixed the height dont use heigth or use min-..dont use height=300px */
+  color: black;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgb(171, 170, 170);
+}
+
+.imgcontainer {
+  height: 120px;
+  width: 120px;
+  overflow: hidden;
+  border-radius: 50%;
+  margin-left: 80px;
+}
+
+#profile {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+#chnageBtn {
+  height: 40px;
+  width: 100px;
+  background-color: rgb(251, 231, 159);
+  cursor: pointer;
+}
+
+#darkmode {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  height: 50px;
+  width: 120px;
+  background-color: #111718;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.dark .card {
+  background-color: #222;
+  color: white;
+}

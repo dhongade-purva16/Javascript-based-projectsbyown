@@ -1,0 +1,59 @@
+body {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.age-calculator {
+  background-color: cornsilk;
+  width: 600px;
+  min-height: 600px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+#CalHeading {
+  color: rgb(142, 198, 20);
+  font-size: 35px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  /* font-weight: 800; */
+}
+
+#Userinput {
+  height: 50px;
+  width: 400px;
+  background-color: rgb(213, 241, 152);
+  color: black;
+  border: none;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  display: block;
+  margin: 100px 100px;
+}
+
+#ClickBtn {
+  height: 50px;
+  width: 150px;
+  font-size: 20px;
+  border-radius: 10px;
+  background-color: rgb(142, 198, 20);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  border: none;
+  color: black;
+  text-align: center;
+}
+
+#outputBox {
+  height: 80px;
+  width: 500px;
+  margin: 100px 50px;
+  border: 2px solid rgb(126, 214, 43);
+  border-radius: 20px;
+  padding-top: 35px;
+  font-size: 30px;
+}
