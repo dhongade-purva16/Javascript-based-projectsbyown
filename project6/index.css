@@ -1,0 +1,43 @@
+body {
+  background-color: black;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Box {
+  height: 50%;
+  width: 50%;
+  background-color: antiquewhite;
+  border-radius: 10px;
+  color: rgb(226, 43, 168);
+  padding-left: 30px ;
+  position: relative;
+}
+
+.Quote-box {
+  position: absolute;
+  height: 50%;
+  width: 80%;
+  padding: 30px 20px;
+  bottom: 40px;
+  left: 60px;
+  background-color: rgb(235, 207, 207);
+  border-radius: 20px;
+  color: rgb(59, 53, 55);
+  font-size: 25px;
+ 
+  /* top: 50%;
+  right: 20%; */
+}
+
+p{
+  min-height: 60px;
+  width: 500px;
+  border-radius: 10px;
+  background-color: rgb(236, 155, 188);
+  margin-left: 55px;
+   padding-left: 20px;
+  padding-top: 10px;
+}

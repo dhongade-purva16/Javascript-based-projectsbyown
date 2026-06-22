@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body style="display: flex; height: 100vh; justify-content: center; align-items: center;">
+
+    <div class="expenseTracker" style="display: flex; flex-direction: column; gap: 20px;">
+        <h1>EXPENSE TRACKER </h1>
+
+        <div class="InputBox">
+
+            <input type="text" id="name" placeholder="Add Expense Name">
+            <input type="number" id="amount" placeholder=" Add Expense Amount">
+        </div>
+
+        <button id="AddBtn">Add Expense</button>
+
+        <ul id="expenselist"
+            style="min-height: 200px; width: auto; background-color: rgb(192, 186, 186); columns: rgb(6, 6, 6);">
+            
+        </ul>
+
+        <p id="totalBox"></p>
+
+
+    </div>
+</body>
+<script src="./index.js"></script>
+
+</html>

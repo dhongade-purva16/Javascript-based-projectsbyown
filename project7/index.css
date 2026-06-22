@@ -1,0 +1,88 @@
+body {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://cdn.wallpapersafari.com/0/8/M5oxKz.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  width: 45%;
+  min-width: 500px;
+  min-height: 400px;
+  background-color: rgb(120, 114, 114);
+  margin: 30px;
+}
+
+
+h1 {
+  display: flex;
+  justify-content: space-between;
+  background-color: yellow;
+  padding: 20px;
+}
+
+p{
+   color:white;
+   font-size: 25px;
+}
+
+.TaskArea {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  /* padding: 10px; */
+}
+
+input {
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: large;
+  width: 85%;
+  border-bottom: 4px solid rgb(247, 197, 80);
+  transition: all 0.3s ease;
+}
+
+input:hover {
+  transform: translateY(-5px);
+}
+/* input:focus {
+  border-color:  rgba(132, 123, 123, 0.5);
+} */
+
+button {
+  width: 10%;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 40px;
+  background-color: rgb(202, 232, 243);
+  color: rgb(77, 206, 249);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover {
+  transform: translateY(-5px);
+}
+
+/* #addedTask{
+  padding: 20px;
+  width:86%;
+  background-color: aliceblue;
+  color: rgb(108, 105, 105);
+  border-bottom: 3px solid rgb(247, 197, 80);;
+} */
+
+ul{
+  /* display: flex;
+  justify-content: space-between; */
+  font-size: 25px;
+  padding: 2px;
+  display: block;
+}

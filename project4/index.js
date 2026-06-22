@@ -4,6 +4,9 @@ const container = document.querySelector(".color-container");
 for (let button of buttons) {
   button.addEventListener("click", function () {
     const identifyBtn = this.id;
-    container.style.backgroundColor = identifyBtn;
+
+    if ((container.style.backgroundColor === identifyBtn))
+      container.style.backgroundColor = "black";
+    else container.style.backgroundColor = identifyBtn;
   });
 }

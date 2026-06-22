@@ -1,0 +1,51 @@
+body {
+  background-color: black;
+  height: 100vh;
+}
+
+.box {
+  background-color: color-mix(in xyz, lightblue 30%, lightyellow 40%);
+  width: 90%;
+  max-width: 700px;
+  min-height: 450px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+h2 {
+  color: white;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start;   take width of only text length */
+  gap: 15px;
+}
+
+.option {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.option:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
+
+#next {
+  margin-top: 50px;
+  padding: 10px;
+  width: 100px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+#next:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
